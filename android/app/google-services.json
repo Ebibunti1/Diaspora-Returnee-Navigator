@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255213095530",
+    "project_id": "ethiopia-returnee",
+    "storage_bucket": "ethiopia-returnee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255213095530:android:ffcb0ca3c2ea2ad231d813",
+        "android_client_info": {
+          "package_name": "com.example.diaspora_navigator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCq0jNx4aFlBSsCw4XhQPFhmbLuZQFDHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
